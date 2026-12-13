@@ -1,6 +1,6 @@
 # Hi, I'm Nupoor 👋
 
-### Desktop Support Engineer → Aspiring Software Developer
+### Desktop Support Engineer → Software Developer
 
 I'm currently working as a Desktop Support Engineer while actively transitioning into Software Development.
 
